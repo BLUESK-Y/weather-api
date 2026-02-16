@@ -41,7 +41,7 @@ const displayWeather=(data)=>{
 const getWeatherData=async(city)=>{
     try {
         loading.classList.remove("d-none")
-        const response=await fetch(`http://api.openweathermap.org/data/2.5/weather?q=${city}&APPID=78070de9855edb93e31f457d0e0de6f8&units=metric`)
+        const response=await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&APPID=78070de9855edb93e31f457d0e0de6f8&units=metric`)
         loading.classList.add("d-none")
 
        
